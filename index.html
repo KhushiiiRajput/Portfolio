@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Dancing+Script:wght@400..700&family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Exile&family=Great+Vibes&family=Kapakana:wght@300..400&family=Monoton&family=Pacifico&family=Permanent+Marker&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Satisfy&family=Sevillana&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Dancing+Script:wght@400..700&family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Exile&family=Great+Vibes&family=Kapakana:wght@300..400&family=Monoton&family=Pacifico&family=Permanent+Marker&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Satisfy&family=Sevillana&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Dancing+Script:wght@400..700&family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Exile&family=Great+Vibes&family=Kapakana:wght@300..400&family=M+PLUS+Rounded+1c&family=Monoton&family=Pacifico&family=Permanent+Marker&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Satisfy&family=Sevillana&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>KhushiVerma-Portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-left: 30px;
+        padding-right: 30px;
+        height: 80px;
+      }
+      nav > h2 {
+        color: white;
+        font-size: 40px;
+        font-family: "Monoton", sans-serif;
+      }
+
+      nav > ul {
+        color: white;
+        list-style: none;
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        gap: 10px;
+      }
+
+      nav > ul > li {
+        font-size: 20px;
+      }
+
+      #hero_section > div > img {
+        padding-left: 70px;
+      }
+
+      #hero_section > div > h2 {
+        color: white;
+        display: flex;
+        /* justify-content: right; */
+        /* padding-right: 300px; */
+        font-size: 40px;
+        font-family: "Edu VIC WA NT Hand Pre", cursive;
+      }
+
+      #hero_section > div > h1 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        /* justify-content: right; */
+        /* padding-right: 300px; */
+        font-size: 50px;
+        font-family: "Dancing Script", cursive;
+      }
+
+      #hero_section {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        align-items: center;
+      }
+
+      #hero_section > div > div {
+        text-align: center;
+      }
+
+      #hero_section > div > div > button {
+        background-color: transparent;
+        border: 2px solid rgba(180, 107, 42, 0.959);
+        border-radius: 10px;
+        padding: 10px;
+        color: white;
+        cursor: pointer;
+        width: fit-content;
+      }
+
+      #about > div > h1 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 50px;
+        padding-top: 30px;
+        padding-left: 20px;
+      }
+
+      #about > div > p {
+        color: white;
+        font-size: 30px;
+        padding: 80px;
+      }
+
+      #services {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      #services > div {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      #services > div > div > h3 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 20px;
+        padding-top: 30px;
+        justify-content: center;
+        font-family: "M PLUS Rounded 1c", sans-serif;
+      }
+
+      #services > div > div > p {
+        color: white;
+        font-size: 18px;
+        padding-top: 20px;
+      }
+
+      #services > div > h1 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 50px;
+        padding-top: 30px;
+        padding-left: 20px;
+      }
+
+      /* #services > div > div > img {
+        justify-content: space-around;
+        padding-top: 50px;
+      } */
+
+      #skills > div > h1 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 50px;
+        padding-top: 30px;
+        padding-left: 20px;
+      }
+
+      #skills > div > p {
+        color: white;
+        font-size: 20px;
+        padding: 40px;
+      }
+
+      #skills > div > h2 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 35px;
+        padding-top: 30px;
+        padding-left: 40px;
+        padding-bottom: 30px;
+      }
+
+      #skills {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      #skills > div > div > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.233);
+        padding: 20px;
+        border-radius: 20px;
+      }
+      #skills > div > div {
+        display: flex;
+        gap: 20px;
+      }
+
+      #skills > div > div > div > h3 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 25px;
+        /* padding-top: 30px; */
+        justify-content: center;
+        font-family: "M PLUS Rounded 1c", sans-serif;
+      }
+
+      #skills > div > div > div > p {
+        color: white;
+        font-size: 18px;
+        padding-top: 20px;
+      }
+
+      #priority > div > h1 {
+        color: rgba(180, 107, 42, 0.959);
+        display: flex;
+        font-size: 45px;
+        padding-top: 30px;
+        padding-left: 20px;
+      }
+
+      #priority > div {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      #priority > div > div > div > ul > li > h3 {
+        color: rgba(180, 107, 42, 0.959);
+        font-size: 25px;
+      }
+
+      #priority > div > div {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      #about > div > img {
+        width: 200px;
+      }
+
+      #about > div > p {
+        transform: translateY(-200px);
+      }
+
+      #border {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+      }
+
+      #about {
+        position: relative;
+        height: 400px;
+      }
+
+      #services > div > div {
+        flex: 24%;
+        /* background-color: rgba(255, 255, 255, 0.199); */
+        padding: 20px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: all .3s linear;
+      }
+
+      #services > div > div:hover{
+        background-color: rgba(255, 255, 255, 0.199);
+        cursor: pointer;
+      }
+
+      #skills > div > div {
+        transition: all 0.3s linear;
+      }
+
+      #skills > div > div > div:hover {
+        background-color: rgba(255, 255, 255, 0.466);
+        cursor: pointer;
+      }
+
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      @media only screen and (max-width: 1204px){
+        #skills > div > div {
+          justify-content: center;
+        }
+
+        #skills > div > div > div {
+          width: 28vw;
+        }
+      }
+
+      @media only screen and (max-width: 1065px){
+        #priority > div > div {
+          width: 50%;
+        }
+
+        #priority > div {
+          align-items: center;
+        }
+
+        #services > div {
+          flex-direction: column;
+        }
+        #skills > div > div > div {
+          flex-direction: column;
+        }
+
+        #hero_section > div > img {
+          width: 300px;
+        }
+      }
+
+      @media only screen and (max-width: 996px) {
+        #hero_section {
+          gap: 50px;
+        }
+
+        #hero_section {
+          justify-content: normal;
+        }
+
+        #about > div > p {
+          padding: 60px;
+          font-size: 25px;
+        }
+
+        nav > h2 {
+          font-size: 20px;
+        }
+
+      }
+
+      @media only screen and (max-width: 756px) {
+        nav > h2 {
+          font-size: 20px;
+        }  
+
+        #hero_section > div > img {
+          padding: 0px;
+        }
+
+        #services > div > h1 {
+          font-size: 40px;
+        }
+
+        #priority > div > div {
+          width: 40%;
+        }
+
+         #hero_section > div > h2 {
+          width: 30px;
+        }
+
+        #hero_section > div > h1 {
+          width: 32px;
+        }
+
+        #priority > div {
+          flex-direction: column;
+          padding-bottom: 20px;
+        }
+
+        #priority > div > div > div > p {
+          width: 200px;
+        }
+        
+        footer {
+          padding-top: 10px;
+        }
+      }
+
+      @media only screen and (max-width: 678px) {
+         #priority > div > div {
+          width: 35%;
+         }
+
+         /* #priority > div > div > div > ul > li > h3 {
+          font-size: 20px;
+         }
+
+         #priority > div > div > div > p {
+          font-size: 8px;
+         } */
+      }
+
+      @media only screen and (max-width: 500px) {
+        #hero_section > div > img {
+          width: 200px;
+        }
+
+        #hero_section > div > h2 {
+          font-size: 20px;
+        }
+
+        #hero_section > div > h1 {
+          font-size: 25px;
+        }
+
+         #hero_section > div > div > button {
+          width: 100px;
+         }
+
+         #hero_section > div {
+          align-items: center;
+          justify-content: center;
+          padding: 0px;
+          transform: translateX(40px);
+         }
+
+         header {
+          display: none;
+         }
+
+         #about > div > h1 {
+          font-size: 30px;
+         }
+
+         #about > div > img {
+          width: 150px;
+         }
+
+        #about > div > p {
+          font-size: 20px;
+        }
+
+      }
+
+      @media only screen and (max-width: 400px) {
+         #hero_section > div > img {
+          width: 160px;
+          padding-left: 0px;
+         }
+
+         #skills > div > div {
+          gap: 10px;
+          justify-content: center;
+          align-items: center;
+         }
+
+          #skills > div > div > h3 {
+            font-size: 15px;
+          }
+
+           #skills > div > div > p {
+            font-size: 8px;
+           }
+      }
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2>KHUSHI VERMA</h2>
+        <ul>
+          <li>Home</li>
+          <li>About Me</li>
+          <li>Services</li>
+          <li>Skills</li>
+          <li>Projects</li>
+          <li>contact</li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <main>
+      <section id="hero_section">
+        <div>
+          <img src="image.jpg" alt="" width="400" />
+        </div>
+        <div>
+          <h2>Greetings! I'm</h2>
+          <br />
+          <h1>KHUSHI VERMA</h1>
+          <br />
+          <h2>And I'm a Web Developer</h2>
+          <br />
+          <div>
+            <button>More About Me</button>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <section id="about">
+        <div>
+          <h1>ABOUT ME</h1>
+          <br /><br /><br />
+          <img src="border.png" alt="" />
+          <p>
+            Greetings! I'm Khushi Verma, a passionate Front-end Developer
+            dedicated to crafting exceptional and user-friendly websites. With a
+            comprehensive skill set that encompasses HTML, CSS, JavaScript,
+            React.js, PHP, and MySQL, I bring creativity and functionality
+            together to deliver top-notch web experiences.
+          </p>
+          <img src="border(1).png" alt="" id="border" />
+        </div>
+      </section>
+      <hr />
+      <section id="services">
+        <div>
+          <h1>DIVERSE SERVICES OFFERED</h1>
+        </div>
+        <div>
+          <div>
+            <img src="website_design.png" alt="" width="200px" />
+            <h3>Website Design</h3>
+            <p>
+              Crafting visually appealing and engaging designs tailored to your
+              brand and audience.
+            </p>
+          </div>
+          <div>
+            <img src="manipulation.png" alt="" width="200px" />
+            <h3>Manipulation</h3>
+            <p>
+              Expertise in modifying and enhancing existing projects to meet
+              evolving requirements.
+            </p>
+          </div>
+          <div>
+            <img src="e-commerce solutions.png" alt="" width="200px" />
+            <h3>E-Commerce Solutions</h3>
+            <p>
+              Building robust and secure e-commerce platforms that facilitate
+              seamless online transactions.
+            </p>
+          </div>
+          <div>
+            <img src="SEO-friendly.png" alt="" width="200px" />
+            <h3>SEO-Friendly</h3>
+            <p>
+              Implementing search engine optimization techniques to boost your
+              website's visibility and ranking.
+            </p>
+          </div>
+        </div>
+      </section>
+      <br /><br />
+      <hr />
+      <section id="skills">
+        <div>
+          <h1>SKILLS & EXPERTISE</h1>
+          <p>
+            My proficiency in front-end development extends to three years of
+            practical experience, during which I have honed my skills in
+            creating engaging and seamless user interfaces. I specialize in not
+            only building websites from scratch but also excel in modifying
+            existing projects to enhance their functionality and aesthetics.
+          </p>
+        </div>
+        <div>
+          <h2>TECHNOLOGICAL TOOLBOX</h2>
+          <div>
+            <div>
+              <h3>HTML & CSS</h3>
+              <p>
+                Mastery in structuring and styling web content for optimal
+                presentation and user experience.
+              </p>
+            </div>
+            <div>
+              <h3>JAVASCRIPT & REACT.JS</h3>
+              <p>
+                Leveraging the power of dynamic scripting and React.js for
+                interactive and responsive interfaces.
+              </p>
+            </div>
+            <div>
+              <h3>PHP & MySQL</h3>
+              <p>
+                Building robust back-end systems for seamless data management
+                and dynamic content.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <br /><br />
+      <section id="priority">
+        <div>
+          <h1>WHY CHOOSE ME?</h1>
+        </div>
+        <div>
+          <img src="partners.png" alt="" width="400px" />
+          <div>
+            <div>
+              <ul>
+                <li><h3>Creativity</h3></li>
+              </ul>
+              <p>
+                I bring a unique and creative touch to every project, ensuring
+                that it stands out in the digital landscape.
+              </p>
+            </div>
+            <div>
+              <ul>
+                <li><h3>Adaptability</h3></li>
+                <p>
+                  Proficient in adapting to the latest industry trends and
+                  technologies for cutting-edge solutions.
+                </p>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li><h3>Detail-Oriented</h3></li>
+                <p>
+                  Meticulous attention to detail, ensuring pixel-perfect designs
+                  and flawless functionality.
+                </p>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li><h3>Experience</h3></li>
+                <p>
+                  Three years of hands-on experience, refining my skills and
+                  staying ahead of the curve in the ever-evolving tech world.
+                </p>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+    </main>
+    <footer> &copy Khushi verma</footer>
+  </body>
+</html>
